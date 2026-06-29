@@ -1,0 +1,23 @@
+.search-bar-container {
+  max-width: 600px;
+  margin: 0 auto 30px;
+}
+.search-input-wrapper {
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+.search-icon {
+  position: absolute;
+  left: 15px;
+}
+.search-input {
+  padding-left: 45px;
+  font-size: 1.1rem;
+  border-radius: var(--radius-full);
+  box-shadow: var(--shadow-sm);
+  border: 2px solid transparent;
+}
+.search-input:focus {
+  background: white;
+}

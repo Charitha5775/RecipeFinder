@@ -1,0 +1,22 @@
+.empty-state {
+  text-align: center;
+  padding: 60px 20px;
+  color: var(--text-main);
+}
+.empty-state-icon {
+  background: rgba(255, 107, 107, 0.1);
+  width: 100px;
+  height: 100px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0 auto 20px;
+}
+.empty-state h3 {
+  font-size: 1.5rem;
+  margin-bottom: 10px;
+}
+.empty-state p {
+  color: var(--text-light);
+}

@@ -1,0 +1,24 @@
+# Frontend ignores
+node_modules/
+build/
+.env
+.DS_Store
+
+# Backend ignores
+target/
+*.jar
+*.war
+.idea/
+.classpath
+.project
+.settings/
+*.class
+
+# Logs
+logs/
+*.log
+
+# Other
+coverage/
+.vscode/
+venv/

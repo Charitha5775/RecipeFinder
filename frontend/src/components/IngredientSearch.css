@@ -1,0 +1,59 @@
+.ingredient-search {
+  max-width: 700px;
+  margin: 0 auto;
+  background: white;
+  padding: 30px;
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-md);
+}
+.ingredient-form {
+  display: flex;
+  gap: 15px;
+  margin-bottom: 20px;
+}
+.ingredient-input {
+  flex-grow: 1;
+}
+.ingredient-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-bottom: 25px;
+  min-height: 40px;
+}
+.ingredient-tag {
+  background: rgba(29, 209, 161, 0.1);
+  color: #0b8c6a;
+  padding: 8px 16px;
+  border-radius: var(--radius-full);
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-weight: 600;
+  font-size: 0.9rem;
+}
+.remove-tag {
+  color: #0b8c6a;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  padding: 2px;
+}
+.remove-tag:hover {
+  background: rgba(11, 140, 106, 0.2);
+}
+.ingredient-action {
+  text-align: center;
+}
+.search-btn {
+  width: 100%;
+  padding: 16px;
+  font-size: 1.1rem;
+}
+.search-btn:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+  transform: none;
+  box-shadow: none;
+}

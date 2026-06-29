@@ -1,0 +1,300 @@
+/* ---- Ingredient result list layout ---- */
+.ingredient-results-list {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+  margin-top: 10px;
+}
+
+/* ---- Individual result card ---- */
+.ingredient-result-card {
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+  padding: 0;
+  box-shadow: var(--shadow-md);
+  transition: box-shadow 0.25s ease;
+}
+
+.ingredient-result-card:hover {
+  box-shadow: var(--shadow-lg);
+}
+
+/* ---- Card header row ---- */
+.irc-header {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  padding: 18px 20px;
+  cursor: default;
+}
+
+.irc-thumb {
+  width: 80px;
+  height: 80px;
+  object-fit: cover;
+  border-radius: var(--radius-md);
+  flex-shrink: 0;
+}
+
+.irc-header-info {
+  flex: 1;
+  min-width: 0;
+}
+
+.irc-meta-row {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 6px;
+  flex-wrap: wrap;
+}
+
+.irc-match-badge {
+  color: white;
+  font-size: 0.8rem;
+  font-weight: 700;
+  padding: 3px 10px;
+  border-radius: var(--radius-full);
+}
+
+.irc-cat-badge {
+  font-size: 0.75rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  color: var(--text-light);
+  background: rgba(0, 0, 0, 0.06);
+  padding: 3px 8px;
+  border-radius: var(--radius-md);
+}
+
+.irc-title {
+  font-family: 'Outfit', sans-serif;
+  font-size: 1.15rem;
+  font-weight: 700;
+  color: var(--text-main);
+  text-decoration: none;
+  display: block;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  transition: color 0.2s ease;
+  margin-bottom: 5px;
+}
+
+.irc-title:hover {
+  color: var(--primary);
+}
+
+.irc-summary {
+  font-size: 0.88rem;
+  color: var(--text-light);
+}
+
+.irc-summary .have-count {
+  color: #2e7d32;
+  font-weight: 600;
+}
+
+.irc-summary .need-count {
+  color: #b71c1c;
+  font-weight: 600;
+}
+
+.irc-expand-btn {
+  color: var(--text-light);
+  padding: 8px;
+  border-radius: var(--radius-md);
+  flex-shrink: 0;
+  transition: all 0.2s ease;
+}
+
+.irc-expand-btn:hover {
+  color: var(--primary);
+  background: rgba(230, 81, 0, 0.06);
+}
+
+/* ---- Expanded body ---- */
+.irc-body {
+  border-top: 1.5px solid var(--border);
+  padding: 20px 22px;
+  display: flex;
+  flex-direction: column;
+  gap: 22px;
+}
+
+.irc-section {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.irc-section-title {
+  font-size: 0.92rem;
+  font-weight: 700;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  padding-bottom: 6px;
+  border-bottom: 1px solid var(--border);
+}
+
+.irc-section-title.have {
+  color: #2e7d32;
+}
+
+.irc-section-title.need {
+  color: #b71c1c;
+}
+
+/* ---- Ingredient list ---- */
+.irc-ing-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.irc-ing-item {
+  display: flex;
+  align-items: flex-start;
+  font-size: 0.95rem;
+  padding: 6px 8px;
+  border-radius: 8px;
+}
+
+.irc-ing-item.have {
+  background: rgba(46, 125, 50, 0.06);
+  color: var(--text-main);
+  gap: 8px;
+}
+
+.irc-ing-item.need {
+  background: rgba(183, 28, 28, 0.04);
+  color: var(--text-main);
+}
+
+.irc-checkbox-label {
+  display: flex;
+  align-items: flex-start;
+  gap: 8px;
+  cursor: pointer;
+  width: 100%;
+  line-height: 1.4;
+}
+
+.irc-checkbox-label:hover span {
+  color: var(--primary);
+}
+
+/* ---- Add button ---- */
+.irc-add-btn {
+  align-self: flex-start;
+  transition: all 0.25s ease;
+}
+
+/* ---- Perfect match message ---- */
+.irc-perfect-match {
+  text-align: center;
+  font-weight: 600;
+  font-size: 1rem;
+  color: #2e7d32;
+  padding: 12px;
+  background: rgba(46, 125, 50, 0.08);
+  border-radius: var(--radius-md);
+}
+
+/* ---- Missing ingredients header row ---- */
+.irc-missing-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px;
+  padding-bottom: 8px;
+  border-bottom: 1px solid var(--border);
+  margin-bottom: 4px;
+}
+
+.irc-missing-controls {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.irc-toggle-all-btn {
+  font-size: 0.82rem;
+  color: var(--primary);
+  font-weight: 600;
+  text-decoration: underline;
+  background: none;
+  border: none;
+  cursor: pointer;
+  padding: 0;
+}
+
+.irc-selected-badge {
+  font-size: 0.8rem;
+  color: var(--text-light);
+  background: rgba(230, 81, 0, 0.08);
+  padding: 2px 10px;
+  border-radius: var(--radius-full);
+  font-weight: 500;
+}
+
+/* ---- Missing ingredient checkbox row ---- */
+.missing-item {
+  background: transparent;
+  border-radius: 8px;
+  padding: 0 !important;
+  transition: background 0.15s ease;
+}
+
+.missing-item.is-selected {
+  background: rgba(230, 81, 0, 0.05);
+}
+
+.irc-missing-label {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  padding: 9px 8px;
+  cursor: pointer;
+  width: 100%;
+  border-radius: 8px;
+}
+
+.irc-missing-label:hover {
+  background: rgba(230, 81, 0, 0.06);
+}
+
+.irc-ing-checkbox {
+  width: 17px;
+  height: 17px;
+  min-width: 17px;
+  margin-top: 2px;
+  cursor: pointer;
+  accent-color: var(--primary);
+  flex-shrink: 0;
+}
+
+.irc-ing-text {
+  font-size: 0.95rem;
+  color: var(--text-main);
+  line-height: 1.45;
+}
+
+@media (max-width: 600px) {
+  .irc-thumb {
+    width: 60px;
+    height: 60px;
+  }
+  .irc-title {
+    font-size: 1rem;
+  }
+  .irc-missing-header {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+}
