@@ -124,7 +124,13 @@ public class RecipeServiceImpl implements RecipeService {
         response.setDescription(recipe.getDescription());
         response.setImageUrl(recipe.getImageUrl());
         response.setIngredients(recipe.getIngredients());
-        response.setInstructions(recipe.getInstructions());
+        if (recipe.getInstructions() != null) {
+            response.setInstructions(recipe.getInstructions().stream()
+                    .map(inst -> inst.replace("\u00A0", " ").replace("\\xa0", " ").trim())
+                    .collect(java.util.stream.Collectors.toList()));
+        } else {
+            response.setInstructions(null);
+        }
         response.setCookTime(recipe.getCookTime());
         response.setPrepTime(recipe.getPrepTime());
         response.setCategory(recipe.getCategory());
