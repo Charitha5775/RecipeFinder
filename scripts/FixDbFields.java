@@ -7,7 +7,7 @@ import org.bson.Document;
 
 public class FixDbFields {
     public static void main(String[] args) {
-        String uri = "mongodb+srv://charithavemuri17_db_user:ILN3jgXcgilKvazX@rf.7kcflaq.mongodb.net/recipefinder?appName=RF";
+        String uri = System.getenv("MONGODB_URI") != null ? System.getenv("MONGODB_URI") : "mongodb://localhost:27017/recipefinder";
         try (MongoClient mongoClient = MongoClients.create(uri)) {
             MongoDatabase database = mongoClient.getDatabase("recipefinder");
             MongoCollection<Document> collection = database.getCollection("recipes");

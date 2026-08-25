@@ -15,7 +15,7 @@ import java.util.regex.Pattern;
 
 public class MapImages {
 
-    private static final String MONGO_URI = "mongodb+srv://charithavemuri17_db_user:ILN3jgXcgilKvazX@rf.7kcflaq.mongodb.net/recipefinder?appName=RF";
+    private static final String MONGO_URI = System.getenv("MONGODB_URI") != null ? System.getenv("MONGODB_URI") : "mongodb://localhost:27017/recipefinder";
     private static final String DB_NAME = "recipefinder";
     private static final String COLLECTION_NAME = "recipes";
     private static final String IMAGES_DIR = "../frontend/public/images";

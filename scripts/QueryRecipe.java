@@ -9,7 +9,8 @@ import java.util.List;
 
 public class QueryRecipe {
     public static void main(String[] args) {
-        try (MongoClient mongoClient = MongoClients.create("mongodb://localhost:27017")) {
+        String mongoUri = System.getenv("MONGODB_URI") != null ? System.getenv("MONGODB_URI") : "mongodb://localhost:27017/recipefinder";
+        try (MongoClient mongoClient = MongoClients.create(mongoUri)) {
             MongoDatabase database = mongoClient.getDatabase("recipefinder");
             MongoCollection<Document> collection = database.getCollection("recipes");
 

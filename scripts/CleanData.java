@@ -11,7 +11,7 @@ import java.util.List;
 
 public class CleanData {
 
-    private static final String MONGO_URI = "mongodb://localhost:27017";
+    private static final String MONGO_URI = System.getenv("MONGODB_URI") != null ? System.getenv("MONGODB_URI") : "mongodb://localhost:27017/recipefinder";
     private static final String DB_NAME = "recipefinder";
     private static final String COLLECTION_NAME = "recipes";
 
